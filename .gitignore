@@ -1,0 +1,11 @@
+*
+!.gitignore
+!ekstrak_tekstur.py
+!elbow_method.png
+!elbow_silhouette.py
+!fitur_glcm_hasil.csv
+!grafik_cluster_glcm.png
+!gui_deteksi_air.py
+!hasil_clustering_glcm.csv
+!kmeans_glcm.py
+!proses_dataset.py
